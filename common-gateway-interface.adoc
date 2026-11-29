@@ -1,0 +1,8 @@
+= Common Gateway Interface
+:toc: left
+
+[quote]
+link:https://en.wikipedia.org/wiki/Common_Gateway_Interface[Common Gateway Interface]
+
+* 웹 서버가 HTTP 요청을 처리하기 위해 외부 프로그램을 실행할 수 있게 하는
+  interface
