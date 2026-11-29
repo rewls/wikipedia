@@ -1,0 +1,6 @@
+= Web server
+
+[quote]
+link:https://en.wikipedia.org/wiki/Web_server[Web server]
+
+* HTTP 요청을 받는 컴퓨터 소프트웨어
