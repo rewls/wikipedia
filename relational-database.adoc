@@ -1,0 +1,8 @@
+= Relational database
+:toc: left
+
+[quote]
+link:https://en.wikipedia.org/wiki/Relational_database[Relational database]
+
+* Relational Database Management System(RDBMS)는 데이터를 행과 열을 사용해
+  구조화된 형식으로 저장
