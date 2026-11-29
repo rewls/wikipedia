@@ -1,0 +1,18 @@
+= Proxy server
+:toc: left
+
+[quote]
+link:https://en.wikipedia.org/wiki/Proxy_server[Proxy server]
+
+* 요청하는 client와 응답하는 server 사이 server application
+* 요청을 평가하고 network transaction 수행
+* 분산 시스템 위해 고안
+
+== 유형
+
+gateway:: 수정하지 않고 전달
+forward proxy:: Internet 대상
+reverse proxy::
+* internal 대상
+* TLS termination, TLS 관련 일 수행
+* load balancing
