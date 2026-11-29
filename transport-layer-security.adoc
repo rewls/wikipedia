@@ -1,0 +1,8 @@
+= Transport Layer Security
+:toc: left
+
+[quote]
+link:https://en.wikipedia.org/wiki/Transport_Layer_Security[Transport Layer Security]
+
+* 컴퓨터 application 사이 보안을 제공하는 암호화 프로토콜
+* HTTPS에 사용
