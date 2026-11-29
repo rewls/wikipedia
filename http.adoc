@@ -1,0 +1,10 @@
+= HTTP
+
+[quote]
+link:https://en.wikipedia.org/wiki/HTTP[HTTP]
+
+* Hypertext Transfer Protocol
+* web 데이터 통신의 근간
+* client-server model에서 request-response protocol
+* client가 request를 보내 통신을 시작
+* 중간 network 요소 허용
