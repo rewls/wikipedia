@@ -1,0 +1,8 @@
+= USB communications device class
+
+[quote]
+link:https://en.wikipedia.org/wiki/USB_communications_device_class[USB communications device class]
+
+* USB 장치 class
+* Abstract Control Model, ACM: 범용 직렬 UART 구현에 사용하는 CDC 사양에
+  정의된 프로토콜
